@@ -4,7 +4,7 @@ Simple Lightweight Graphics Accelerator (SiLGA) is a new Verilog-based project t
 
 SiLGA itself is divided into three major parts:
 * Handling input commands & translating into device functionality
-* The graphics rendering pipeline
+* The [Wiki Page for Graphics Rendering Pipeline](https://github.com/ufosc/SiLGA/wiki/Graphics-Rendering-Pipeline)
 * Translating and outputting the rendered graphics to an external display protocol.
 
 For version 0.0.1 these are the following goals for each portion, respectively:
