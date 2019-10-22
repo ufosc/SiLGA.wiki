@@ -1,6 +1,6 @@
 Welcome to the SiLGA wiki!
 
-Here we'll be laying out the current plans for the project in the near-term.
+Simple Lightweight Graphics Accelerator (SiLGA) is a new Verilog-based project to create a device to render 2D images. Help is needed primarily in the form of digital design and writing test benches. People who have taken Digital Design can most easily work on this project, although those with who have taken Digital Logic and/or Computer Organization are also welcome to get involved and should be able to get up to speed. Since the hardware description language taught at University of Florida is VHDL, learning Verilog will be a new experience for almost everyone.
 
 SiLGA itself is divided into three major parts:
 * Handling input commands & translating into device functionality
