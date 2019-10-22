@@ -1,3 +1,3 @@
 The render pipeline for SiLGA will consist of a shift register in which the current line of an image being rendered will be shifted through, with each layer getting its opportunity to overwrite the current color to itself if the triangle being drawn is within that region. The animation below showcases the functionality if there are only 2-layers and a short scanline.
 
-![2_layer_render_pipeline_animation](https://github.com/ufosc/SiLGA/blob/wiki/animations/render_pipeline.webm)
+![2_layer_render_pipeline_animation](https://github.com/ufosc/SiLGA/blob/wiki/animations/render_pipeline.gif)
